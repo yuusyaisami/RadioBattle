@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dde2e335a4f4af147b41eba2a6bfa0d5, type: 3}
+  m_Name: Intell
+  m_EditorClassIdentifier: 
+  cardName: "\u77E5\u7684"
+  description: "\u8CE2\u3055\u304C\u4E0A\u304C\u308B\u30AB\u30FC\u30C9\u3067\u3059\n\u30E1\u30F3\u30BF\u30EB\u3082\u7652\u3055\u308C\u308B"
+  count: 2
+  statusEffectData:
+    playerEffects:
+    - status: 2
+      baseAmount: 2
+    - status: 0
+      baseAmount: 1
+    radioEffects: []
+    radioMultiplierWeightEffects:
+      viewerEffect: []
+      reputationEffect: []
+      attentionEffect: []
+      noveltyEffect: []
+  adjectiveCardType: 0

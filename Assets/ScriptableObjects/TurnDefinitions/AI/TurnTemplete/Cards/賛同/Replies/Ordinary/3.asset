@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bf156d21270c154388d6cb20d1b0fea, type: 3}
+  m_Name: 3
+  m_EditorClassIdentifier: 
+  entityType: 0
+  dialogueText: "\u3059\u3001\u3059\u3093\u307E\u305B\u3093\n(\u3053\u306E\u4EBA\u3042\u305F\u308A\u5F37\u3044...)"
+  dialogueSpeed: 0.0383
+  dialogueInitPosition: {x: 10, y: 0, z: 0}
+  dialogueSizeFactor: 1
+  delayTalk: 0
+  textPositionType: 0
+  isMoveCameraToCharacter: 1
+  isForcusOnCharacter: 0
+  startGlobalActions:
+  - {fileID: 11400000, guid: e9a71dce3710ef64398c96e7d044dfce, type: 2}
+  endGlobalActions:
+  - {fileID: 11400000, guid: 40c39558d98fc684282d2935d96183b6, type: 2}
+  nextGlobalActions: []
+  commentDefinitions: {fileID: 0}
+  commentDataList:
+  - commentText: "\u4ED5\u65B9\u306A\u3044\u3001\u307E\u304D\u3055\u3093\u306F\u30A2\u30CA\u30ED\u30B0\u3060\uFF01"
+    displayAddDuration: 0
+    textSizeFactor: 1
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+  - commentText: "\u4ED5\u65B9\u306A\u3044"
+    displayAddDuration: 0
+    textSizeFactor: 1
+    textColor: {r: 1, g: 1, b: 1, a: 1}

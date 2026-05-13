@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f1dd37b5ea4f73498963f2311920209, type: 3}
+  m_Name: Create
+  m_EditorClassIdentifier: 
+  cardName: "\u5275\u9020\u8005"
+  description: "\u30AF\u30EA\u30A8\u30A4\u30BF\u30FC\u3063\u3066\u3053\u3068\u3067\u3059\n\u30B7\u30F3\u30D7\u30EB\u306A\u56DE\u7B54"
+  statusEffectData:
+    playerEffects:
+    - status: 1
+      baseAmount: 1
+    radioEffects: []
+    radioMultiplierWeightEffects:
+      viewerEffect: []
+      reputationEffect:
+      - status: 1
+        weight: 2
+      attentionEffect: []
+      noveltyEffect: []
+  effectCardType: 1
+  cardOptionColor: {r: 1, g: 1, b: 1, a: 1}

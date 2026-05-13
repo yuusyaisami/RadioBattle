@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7c233ac4526e54d845322b3fd0de72, type: 3}
+  m_Name: M_Idle
+  m_EditorClassIdentifier: 
+  animationName: Idle
+  frames:
+  - sprite: {fileID: 1588640358, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 1
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1486300477, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1423380541, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -1693938516, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1340688198, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -698298379, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 211320868, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1776892587, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 362425239, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 308718366, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1282972140, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 1
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 168457764, guid: fba2a7544525b3a48b6cf732cb232d66, type: 3}
+    duration: 4
+    headWaitFrame: 0
+    triggerEvents: []
+  fps: 4
+  loop: 1
+  canceledEventName: 
+  endEventName: 

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f1dd37b5ea4f73498963f2311920209, type: 3}
+  m_Name: Youshi
+  m_EditorClassIdentifier: 
+  cardName: "\u5BB9\u59FF"
+  description: "\u898B\u305F\u76EE\u3092\u91CD\u8996\u3057\u307E\u3059\uFF01\u3067\u3082\u3061\u3087\u3063\u3068\u6279\u5224\u3092\u53D7\u3051\u305D\u3046"
+  count: 0
+  statusEffectData:
+    playerEffects: []
+    radioEffects:
+    - status: 3
+      baseAmount: -3
+    radioMultiplierWeightEffects:
+      viewerEffect: []
+      reputationEffect: []
+      attentionEffect:
+      - status: 2
+        weight: 3
+      noveltyEffect: []
+  effectCardType: 1
+  cardOptionColor: {r: 1, g: 1, b: 1, a: 1}

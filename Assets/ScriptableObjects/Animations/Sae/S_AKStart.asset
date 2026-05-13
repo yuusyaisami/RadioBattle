@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7c233ac4526e54d845322b3fd0de72, type: 3}
+  m_Name: S_AKStart
+  m_EditorClassIdentifier: 
+  animationName: 
+  frames:
+  - sprite: {fileID: -701564070, guid: cb5e034aa46908a42ad46bd011275195, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 932037113, guid: cb5e034aa46908a42ad46bd011275195, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1348970656, guid: cb5e034aa46908a42ad46bd011275195, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -466771286, guid: cb5e034aa46908a42ad46bd011275195, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1099303807, guid: cb5e034aa46908a42ad46bd011275195, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  fps: 12
+  loop: 0
+  canceledEventName: 
+  endEventName: 

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f1dd37b5ea4f73498963f2311920209, type: 3}
+  m_Name: Tankyu
+  m_EditorClassIdentifier: 
+  cardName: "\u63A2\u7A76\u8005"
+  description: "\u3059\u3079\u3066\u306F\u5185\u306A\u308B\u597D\u5947\u5FC3\u304B\u3089\uFF01\n\u5FC3\u7406\u3092\u6C42\u3081\u308B\u305D\u306E\u5148\u306B\u306F\uFF1F"
+  statusEffectData:
+    playerEffects:
+    - status: 2
+      baseAmount: 2
+    - status: 0
+      baseAmount: -1
+    radioEffects: []
+    radioMultiplierWeightEffects:
+      viewerEffect: []
+      reputationEffect: []
+      attentionEffect: []
+      noveltyEffect:
+      - status: 2
+        weight: 2
+  effectCardType: 0
+  cardOptionColor: {r: 1, g: 1, b: 1, a: 1}

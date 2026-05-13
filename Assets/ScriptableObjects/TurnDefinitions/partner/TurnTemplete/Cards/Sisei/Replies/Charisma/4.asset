@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bf156d21270c154388d6cb20d1b0fea, type: 3}
+  m_Name: 4
+  m_EditorClassIdentifier: 
+  entityType: 1
+  dialogueText: "\u767E\u5408\u306F\u597D\u307F\u3058\u3083\u306A\u3044\u3093\u3067\u3059\u3000\u3054\u3081\u3093\u306A\u3055\u3044"
+  dialogueSpeed: 0.05
+  dialogueInitPosition: {x: 10, y: 0, z: 0}
+  dialogueSizeFactor: 1
+  delayTalk: 0
+  textPositionType: 0
+  isMoveCameraToCharacter: 1
+  isForcusOnCharacter: 1
+  startGlobalActions:
+  - {fileID: 11400000, guid: 7329a40f8d487af4f827dafd4d6f20cc, type: 2}
+  endGlobalActions: []
+  nextGlobalActions: []
+  commentDefinitions: {fileID: 0}
+  commentDataList: []

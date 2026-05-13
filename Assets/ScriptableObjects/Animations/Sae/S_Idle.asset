@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7c233ac4526e54d845322b3fd0de72, type: 3}
+  m_Name: S_Idle
+  m_EditorClassIdentifier: 
+  animationName: 
+  frames:
+  - sprite: {fileID: -500018889, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 460520227, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -2060843151, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -6547045, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1233953312, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 562462038, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -1639636111, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: -0.05
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1318011382, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: -0.05
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 65399198, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -519389146, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1918071921, guid: b7439977cd3d0224684bc953386dcc7f, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  fps: 4
+  loop: 1
+  canceledEventName: 
+  endEventName: 

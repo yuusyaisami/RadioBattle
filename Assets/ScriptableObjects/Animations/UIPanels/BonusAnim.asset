@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7c233ac4526e54d845322b3fd0de72, type: 3}
+  m_Name: BonusAnim
+  m_EditorClassIdentifier: 
+  animationName: 
+  frames:
+  - sprite: {fileID: 1085827306, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1247098868, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -1626010080, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -815306129, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 382201695, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1616307197, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -2022006196, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -937309398, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 30148155, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -199998996, guid: 6dfbb81e35c5c044a9fc92bf46f9a836, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  fps: 15
+  loop: 0
+  canceledEventName: 
+  endEventName: 

@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed285f3e2f9d297429dc2ad01435f8db, type: 3}
+  m_Name: TurnName
+  m_EditorClassIdentifier: 
+  turnFrequency: 50
+  firstTalkList:
+  - {fileID: 11400000, guid: a28f4e0ce308bc14082283dce4394fdb, type: 2}
+  - {fileID: 11400000, guid: 3557f0d706e7ccb48ba5ee93999fdd21, type: 2}
+  - {fileID: 11400000, guid: 9ffb79ff44d04b04cafba604c00d186d, type: 2}
+  - {fileID: 11400000, guid: cb932508c15f66345b37ff0b07195ed5, type: 2}
+  - {fileID: 11400000, guid: d4d061422badc214b8a91b2488ed25bf, type: 2}
+  - {fileID: 11400000, guid: 53e5aaf7fcca9e342a1b63ced2f653b9, type: 2}
+  - {fileID: 11400000, guid: eb0290a4e6fd54b4ca194768fc98c05c, type: 2}
+  - {fileID: 11400000, guid: 821464e187b580c4391e2d8a8a41742f, type: 2}
+  - {fileID: 11400000, guid: fcdc61d5c57174f4593929a485bd1357, type: 2}
+  - {fileID: 11400000, guid: 16e26aa83458e0c4eb03e2505fff995b, type: 2}
+  themeCardList:
+  - themeCardData: {fileID: 11400000, guid: e73921e8cdf9ead44bb897254613279b, type: 2}
+    adjectiveCardData:
+    - adjectiveCardType: 1
+      talkDataList:
+      - {fileID: 11400000, guid: ea108850dd168e74cae52955bb137f23, type: 2}
+      - {fileID: 11400000, guid: d6456336d7fa2e942b21d7e5e7fa6cae, type: 2}
+    - adjectiveCardType: 8
+      talkDataList:
+      - {fileID: 11400000, guid: b4a272e50205cf5429bb95f131e8862c, type: 2}
+      - {fileID: 11400000, guid: 18e4bea4bb0643a45a6358e776db04c4, type: 2}
+    - adjectiveCardType: 0
+      talkDataList:
+      - {fileID: 11400000, guid: 7d5134c2d1d76e6469d32e72e9f3e91f, type: 2}
+      - {fileID: 11400000, guid: 8a8150e5485c4a743a1b3846f5d36ac9, type: 2}
+    - adjectiveCardType: 2
+      talkDataList:
+      - {fileID: 11400000, guid: 588592037135e024690a9d524a094650, type: 2}
+    - adjectiveCardType: 3
+      talkDataList:
+      - {fileID: 11400000, guid: 43ac8ad891e02d048bb4117c0576db8f, type: 2}
+      - {fileID: 11400000, guid: 81d0427be243d014288e4a2b5d15da02, type: 2}
+    - adjectiveCardType: 4
+      talkDataList:
+      - {fileID: 11400000, guid: 392023828769ad742b9f774dbc019f87, type: 2}
+      - {fileID: 11400000, guid: 4e7d45ad6273b404abfafaa5808525ec, type: 2}
+  - themeCardData: {fileID: 11400000, guid: 3a2fe9db593a0244cb7d6d63eb1b5000, type: 2}
+    adjectiveCardData:
+    - adjectiveCardType: 1
+      talkDataList:
+      - {fileID: 11400000, guid: 26bf7ebed5385af4ca546651e76b0a4e, type: 2}
+      - {fileID: 11400000, guid: b101ecc2b8f92f54cb6ca704d4955f1e, type: 2}
+    - adjectiveCardType: 8
+      talkDataList:
+      - {fileID: 11400000, guid: 47fa94e8e81dffb488b3bfb72622d2c4, type: 2}
+      - {fileID: 11400000, guid: 99117c8e08a95d04285909e115216524, type: 2}
+    - adjectiveCardType: 0
+      talkDataList:
+      - {fileID: 11400000, guid: e3867980a8f18d849b40b9d0e48cfcd3, type: 2}
+      - {fileID: 11400000, guid: 864bcc2aa5c8b8144b70d65ddc586074, type: 2}
+    - adjectiveCardType: 2
+      talkDataList:
+      - {fileID: 11400000, guid: 315e7955ccaae6e42b67cc5a017f04be, type: 2}
+    - adjectiveCardType: 3
+      talkDataList:
+      - {fileID: 11400000, guid: 8bb584c84d39efc4f88a23b3a4914eff, type: 2}
+      - {fileID: 11400000, guid: d71c065f0ced17c44815220199265538, type: 2}
+      - {fileID: 11400000, guid: e516f2911e446764bafc76405234a3c4, type: 2}
+    - adjectiveCardType: 4
+      talkDataList:
+      - {fileID: 11400000, guid: d404a5d96f73ce444a58db1a229ce7cb, type: 2}
+  endTalkList:
+  - {fileID: 11400000, guid: a9e93de3484c40c469dd008d051ed49b, type: 2}

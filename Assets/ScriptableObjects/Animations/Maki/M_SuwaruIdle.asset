@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7c233ac4526e54d845322b3fd0de72, type: 3}
+  m_Name: M_SuwaruIdle
+  m_EditorClassIdentifier: 
+  animationName: 
+  frames:
+  - sprite: {fileID: -222597167, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1449556599, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 1
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1563123579, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -925694940, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 426058772, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 1
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1733877826, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -901461773, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1541568466, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -687410899, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -27535553, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 167340441, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 1
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 1834366287, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 2
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -411933473, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: -2038293002, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 0
+    headWaitFrame: 0
+    triggerEvents: []
+  - sprite: {fileID: 807404621, guid: f09964ee09da46349b5a66307743f092, type: 3}
+    duration: 1
+    headWaitFrame: 0
+    triggerEvents: []
+  fps: 8
+  loop: 1
+  canceledEventName: 
+  endEventName: 

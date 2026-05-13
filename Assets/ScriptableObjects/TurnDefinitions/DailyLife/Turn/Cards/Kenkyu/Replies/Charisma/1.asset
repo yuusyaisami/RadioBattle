@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bf156d21270c154388d6cb20d1b0fea, type: 3}
+  m_Name: 1
+  m_EditorClassIdentifier: 
+  entityType: 0
+  dialogueText: "\u79C1\u306E\u597D\u5947\u5FC3\u306B\u306F\u3001\u4ED6\u4EBA\u3092\u52D5\u304B\u3059\u529B\u304C\u3042\u308B\u3093\u3067\u3059\u3002\n\u4E00\u6B69\u8E0F\u307F\u51FA\u3059\u305F\u3073\u306B\u3001\u5468\u56F2\u306E\u8996\u7DDA\u304C\u5909\u308F\u308B\u3002\u3060\u304B\u3089\u79C1\u306F\u63A2\u7A76\u3067\u3059\u3002"
+  dialogueSpeed: 0.05
+  dialogueInitPosition: {x: 10, y: 0, z: 0}
+  dialogueSizeFactor: 1
+  delayTalk: 0.316
+  textPositionType: 0
+  isMoveCameraToCharacter: 1
+  isForcusOnCharacter: 1
+  startGlobalActions:
+  - {fileID: 11400000, guid: bfe2d1eb557802245ab92da5688ff236, type: 2}
+  endGlobalActions:
+  - {fileID: 11400000, guid: 47e6af9c0036a2646839965bc0e39147, type: 2}
+  nextGlobalActions: []
+  commentDefinitions: {fileID: 0}
+  commentDataList: []
